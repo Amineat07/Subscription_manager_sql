@@ -1,0 +1,15 @@
+CREATE TABLE users (
+    id         BIGSERIAL PRIMARY KEY,
+    first_name TEXT NOT NULL,
+    last_name  TEXT NOT NULL,
+    email      TEXT NOT NULL UNIQUE,
+    is_admin   BOOLEAN NOT NULL DEFAULT FALSE,
+    role       TEXT,
+    password   TEXT NOT NULL,
+    created_at TIMESTAMP NOT NULL DEFAULT NOW(),
+    created_by TEXT,
+    updated_at TIMESTAMP NOT NULL DEFAULT NOW(),
+    updated_by TEXT,
+    deleted_at TIMESTAMP,
+    deleted_by TEXT
+);

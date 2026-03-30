@@ -2,7 +2,7 @@ CREATE TABLE users (
     id         BIGSERIAL PRIMARY KEY,
     first_name TEXT NOT NULL,
     last_name  TEXT NOT NULL,
-    email      TEXT NOT NULL UNIQUE,
+    email      TEXT,
     is_admin   BOOLEAN NOT NULL DEFAULT FALSE,
     role       TEXT,
     password   TEXT NOT NULL,
@@ -13,3 +13,7 @@ CREATE TABLE users (
     deleted_at TIMESTAMP,
     deleted_by TEXT
 );
+
+CREATE UNIQUE INDEX users_email_unique_active
+ON users (email)
+WHERE deleted_at IS NULL;

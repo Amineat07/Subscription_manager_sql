@@ -5,6 +5,7 @@ CREATE TABLE tickets (
     description TEXT NOT NULL,
     link        TEXT,
     priority    TEXT NOT NULL CHECK (priority IN ('low', 'medium', 'high')),
+    status      TEXT NOT NULL DEFAULT 'open' CHECK (status IN ('open', 'in_progress', 'closed')),
     created_at  TIMESTAMP NOT NULL DEFAULT NOW(),
     created_by  TEXT NOT NULL,
     updated_at  TIMESTAMP NOT NULL DEFAULT NOW(),

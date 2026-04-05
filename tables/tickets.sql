@@ -6,9 +6,9 @@ CREATE TABLE tickets (
     link        TEXT,
     priority    TEXT NOT NULL CHECK (priority IN ('low', 'medium', 'high')),
     created_at  TIMESTAMP NOT NULL DEFAULT NOW(),
-    created_by  BIGINT REFERENCES users(id),
+    created_by  TEXT NOT NULL,
     updated_at  TIMESTAMP NOT NULL DEFAULT NOW(),
-    updated_by  BIGINT REFERENCES users(id),
+    updated_by  TEXT NOT NULL,
     deleted_at  TIMESTAMP,
-    deleted_by  BIGINT REFERENCES users(id)
+    deleted_by  TEXT
 );

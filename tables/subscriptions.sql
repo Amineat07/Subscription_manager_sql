@@ -3,7 +3,6 @@ CREATE TABLE subscriptions (
     company_id          BIGINT REFERENCES companies(id),
     user_id             BIGINT REFERENCES users(id),
     tag_id              BIGINT REFERENCES tags(id),
-
     subscription_name   TEXT NOT NULL,
     typ                 TEXT NOT NULL CHECK (typ IN ('contract', 'subscription')),
     contract_number     TEXT,

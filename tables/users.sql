@@ -3,7 +3,7 @@ CREATE TABLE users (
     first_name TEXT NOT NULL,
     last_name  TEXT NOT NULL,
     email      TEXT,
-    role       TEXT,
+    role       TEXT NOT NULL DEFAULT 'user' CHECK (role IN ('user', 'admin')),
     password   TEXT NOT NULL,
     created_at TIMESTAMP NOT NULL DEFAULT NOW(),
     created_by TEXT,

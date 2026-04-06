@@ -4,7 +4,7 @@ CREATE TABLE news_feed (
     content      TEXT NOT NULL,
     image_url    TEXT,
     is_published BOOLEAN NOT NULL DEFAULT false,
-    scheduled_at TIMESTAMP,
+    scheduled_at TIMESTAMPTZ,
     published_at TIMESTAMP,
     created_at   TIMESTAMP NOT NULL DEFAULT NOW(),
     created_by   TEXT NOT NULL,

@@ -1,0 +1,9 @@
+\i /docker-entrypoint-initdb.d/tables/users.sql
+\i /docker-entrypoint-initdb.d/tables/companies.sql
+\i /docker-entrypoint-initdb.d/tables/tags.sql
+\i /docker-entrypoint-initdb.d/tables/subscriptions.sql
+\i /docker-entrypoint-initdb.d/tables/price_changes.sql
+\i /docker-entrypoint-initdb.d/tables/cancellation_reminders.sql
+\i /docker-entrypoint-initdb.d/tables/tickets.sql
+\i /docker-entrypoint-initdb.d/tables/ticket_replies.sql
+\i /docker-entrypoint-initdb.d/tables/news_feed.sql
